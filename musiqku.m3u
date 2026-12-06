@@ -5312,6 +5312,19 @@ https://bintangstreaming.my.id/connect/index.m3u8?channel=ita2&type=m3u8
 #EXTVLCOPT:http-referrer=https://xstream.st/
 https://bintangstreaming.my.id/connect/index.m3u8?channel=ita3&type=m3u8
 
+#EXTINF:-1 tvg-logo="https://assets.goal.com/images/v3/blt077eff519e5ab803/DAZN-Logo.jpg" group-title="LIGA ITALIA",  DAZN SPORTS
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ad16f6a2acd943d1c0d70594d25ab1f3:65728b488a561f79dace611d83067f61
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/tovfcesysk/out/v1/1e7e3ef955454375915779ec58efb576/cenc.mpd
+
+#EXTINF:-1 tvg-logo="https://www.newscaststudio.com/wp-content/uploads/2021/01/cbs-sports-new-logo.png" group-title="LIGA ITALIA", CBS
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=a1ef4ebbfa97942ddb1371ec9b1b969b:b6c549ec7b3ad6710c0f9c2e16e6f22d
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zi0zgzscgv/out/v1/94b5b2ac45fb45c386b57e0b0564a132/cenc.mpd
+
+
 =====================================LIGA PRANCIS==========================================================
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSgBwsAnUCfta5twKImzgvNSx0GeTwBxj8Co36CcQIEY5IVNLNJ7a2R6Cf&s=10" group-title="LIGA PRANCIS", FR 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
