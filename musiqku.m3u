@@ -6294,12 +6294,6 @@ http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07
 #http://mag.trexlive.me:80/play/live.php?mac=00:1A:79:06:9A:77&stream=554968&extension=ts
 
 
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2tBmF_qDeN3yYEbdlj-urFqByN59EITctS5QYskltfYiV2gihDudEE9Q&s=10" group-title="SPORTS", AFROSPORT
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0
-#https://bintangstreaming.my.id/connect/index.m3u8?channel=afro&type=m3u8
-
-
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBYaigtB9_RmK4YahWmT0t-9tUEBMVr8QaRK0CT1dtfGqOvriqAk4ABgXV&s=10" group-title="SPORTS", ARRYADIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0
 #https://cdn.live.easybroadcast.io/abr_corp/73_arryadia_k2tgcj0/corp/73_arryadia_k2tgcj0_480p/chunks_dvr.m3u8
@@ -6459,33 +6453,33 @@ https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/beinsport
 http://nkhwvlfz.ottclub.xyz/iptv/MHG766HMYBABXR/30015/index.m3u8
 
 #EXTINF:-1 tvg-id="bein1" tvg-name="BeIN Sports 1" tvg-logo="https://www.sporcafe-cad55a3442.xyz/assets/images/channels/beinsports1.png" group-title="SPORTS", BeIN Sports TR 1
-#EXTVLCOPT:http-referrer=https://www.sporcafe6.xyz/
-https://bintangstreaming.my.id/connect/index.m3u8?channel=bein1tr&type=m3u8
+#EXTVLCOPT:http-referrer=https://tvjustin.net/
+https://andro.evrenesoglu301.click/checklist/batutest.m3u8
 
 #EXTINF:-1 tvg-id="bein1" tvg-name="BeIN Sports 2" tvg-logo="https://www.sporcafe-cad55a3442.xyz/assets/images/channels/beinsports2.png" group-title="SPORTS", BeIN Sports TR 2
-#EXTVLCOPT:http-referrer=https://www.sporcafe6.xyz/
-https://bintangstreaming.my.id/connect/index.m3u8?channel=bein2tr&type=m3u8
+#EXTVLCOPT:http-referrer=https://tvjustin.net/
+https://andro.evrenesoglu301.click/checklist/androstreamlivebs2.m3u8
 
 #EXTINF:-1 tvg-id="bein1" tvg-name="BeIN Sports 3" tvg-logo="https://www.sporcafe-cad55a3442.xyz/assets/images/channels/beinsports3.png" group-title="SPORTS", BeIN Sports TR 3
-#EXTVLCOPT:http-referrer=https://www.sporcafe6.xyz/
-https://bintangstreaming.my.id/connect/index.m3u8?channel=bein3tr&type=m3u8
+#EXTVLCOPT:http-referrer=https://tvjustin.net/
+https://andro.evrenesoglu301.click/checklist/androstreamlivebs3.m3u8
 
 #EXTINF:-1 tvg-id="bein1" tvg-name="BeIN Sports 4" tvg-logo="https://www.sporcafe-cad55a3442.xyz/assets/images/channels/beinsports4.png" group-title="SPORTS", BeIN Sports TR 4
-#EXTVLCOPT:http-referrer=https://www.sporcafe6.xyz/
-https://bintangstreaming.my.id/connect/index.m3u8?channel=bein4tr&type=m3u8
+#EXTVLCOPT:http-referrer=https://tvjustin.net/
+https://andro.evrenesoglu301.click/checklist/androstreamlivebs4.m3u8
 
 
 #EXTINF:-1 tvg-id="cosmote 2" tvg-name="Cosmote 2" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/47sjz11630100858.png" group-title="SPORTS", COSMOTE 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleCoreMedia/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-https://bintangstreaming.my.id/connect/index.m3u8?channel=cosmote2&type=m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31579/index.m3u8
 
 #EXTINF:-1 tvg-id="cosmote 3" tvg-name="Cosmote 3" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/6l792t1630100876.png" group-title="SPORTS", COSMOTE 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleCoreMedia/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-https://bintangstreaming.my.id/connect/index.m3u8?channel=cosmote3&type=m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31581/index.m3u8
 
 #EXTINF:-1 tvg-id="cosmote 4" tvg-name="Cosmote 4" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/fyiqh51630100896.png" group-title="SPORTS", COSMOTE 4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleCoreMedia/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-https://bintangstreaming.my.id/connect/index.m3u8?channel=cosmote4&type=m3u8
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/31582/index.m3u8
 
 
 
