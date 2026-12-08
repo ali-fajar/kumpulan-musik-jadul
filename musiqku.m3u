@@ -2440,11 +2440,13 @@ https://d1g8wgjurz8via.cloudfront.net/bpk-tv/Andpictures/default/main.mpd
 #KODIPROP:inputstream.adaptive.license_key=a51cbbc384a949f491c3e5a0bd8c7103:4db32e0ff4147db3d833fdcc1d3e123f
 #https://atemecdnbalancer-voe.sysln.id/live/eds/ShenzenTV/mediampd/ShenzenTV.mpd
 
-#EXTINF:-1 group-title="WORLD TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/2a/TVBSNEWS2008.png/revision/latest/scale-to-width-down/300?cb=20231003151627",TVBS News
-#http://202.80.222.20/cdn/iptv/Tvod/001/channel2000040/1024.m3u8
+#EXTINF:-1 group-title="WORLD TV" tvg-logo="https://atta.travel/static/2a5408a2-02be-459c-97e849a59c5989cd/resourcegridlistingimagedefault_4d12532919c64e60a22baf03232bbf94_f719d893132e/images.png",TRAVEL CHINA
+EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/97.0.4692.99 Safari/537.36
+https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index_3.m3u8
 
-#EXTINF:-1 group-title="WORLD TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/e/e9/TVBS_Asia_logo_2017.png",TVBS Asia
-#http://202.80.222.20/cdn/iptv/Tvod/001/channel2000023/1024.m3u8
+#EXTINF:-1 group-title="WORLD TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4AQIu_sqPSPQwLzRQ0C3Ys6I6MQQu458s6JU7Q3ELCw&s", DISCOVERING CHINA
+EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML,like Gecko) Chrome/97.0.4692.99 Safari/537.36
+https://fastlive.cctvplus.com/out/v1/8442c3bfd4c64a3984389328f6087879/index_4.m3u8
 
 #EXTINF:-1 group-title="WORLD TV" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/38/Cctv_4_america.png/revision/latest/scale-to-width-down/250?cb=20200119091533",CCTV 4
 #EXTVLCOPT:http-referrer=http://www.dens.tv/
@@ -2453,11 +2455,8 @@ http://op-group1-swiftservesd-1.dens.tv/s/s19/index.m3u8?app_type=web&amp;userid
 
 
 
-#EXTINF:-1 group-title="WORLD TV" tvg-logo="https://www.visionplus.id/images/repository/681/681-LOGO-m.png",Anhui TV (V+)
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=d71b38eb626d4e9c9297c04a174ab1f8:ed551459c28dacd8a8a3f16a8c5c985b
-#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
-#https://atemecdnbalancer-voe.sysln.id/live/eds/AnhuiTV/mediampd/AnhuiTV.mpd
+#EXTINF:-1 group-title="WORLD TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/7a/GZTV_Logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original", GUANGZHOU TV
+https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 
 #EXTINF:-1 group-title="WORLD TV" tvg-logo="https://www.visionplus.id/images/repository/853/853-LOGO-m.png",Hunan TV (V+)
 EXTVLCOPT:http-referrer=https://www.firstmedia.com
