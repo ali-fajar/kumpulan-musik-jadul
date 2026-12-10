@@ -672,54 +672,37 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
 #EXTVLCOPT:http-referrer=https://xlz.domainkqt.cc/
 #https://live2.jorvakstreamcache.com/live/channel14.m3u8
-https://live2.domainkqt.cc/live/channel4.m3u8
+#https://live2.domainkqt.cc/live/channel4.m3u8
 
-#EXTINF:-1 group-title="LIVE FORSAT" tvg-name="Italia U17 vs Belgia U17" tvg-logo="https://pbs.twimg.com/profile_images/1969536164278226944/e28p665b.jpg",Italia U17 vs Belgia U17
+#EXTINF:-1 group-title="LIVE FORSAT" tvg-name="Italia U17 vs Belgia U17" tvg-logo="https://pbs.twimg.com/profile_images/1969536164278226944/e28p665b.jpg",Spanyol U17 vs Senegal U17
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_mwybsds4
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_mwybsds4
+#KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_iy0p2k0u
+https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_iy0p2k0u
 
 
-#EXTINF:-1 group-title="LIVE FORSAT" tvg-name="Argentina U17 vs Kroasia U17" tvg-logo="https://pbs.twimg.com/profile_images/1969536164278226944/e28p665b.jpg",Argentina U17 vs Kroasia U17
+#EXTINF:-1 group-title="LIVE FORSAT" tvg-name="Argentina U17 vs Kroasia U17" tvg-logo="https://pbs.twimg.com/profile_images/1969536164278226944/e28p665b.jpg",Prancis U17 vs Italia U17
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_vlyo6v3p
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_vlyo6v3p
+#KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_myr54vfp
+https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_myr54vfp
 
 
 #EXTINF:-1 group-title="LIVE FORSAT" tvg-name="Brasil U17 vs Maroko U17" tvg-logo="https://pbs.twimg.com/profile_images/1969536164278226944/e28p665b.jpg",Brasil U17 vs Maroko U17
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_6rs15876
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_6rs15876
+#https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_6rs15876
 
 #EXTINF:-1 group-title="LIVE FORSAT" tvg-name="Spanyol U17 vs Irlandia U17" tvg-logo="https://pbs.twimg.com/profile_images/1969536164278226944/e28p665b.jpg",Spanyol  U17 vs Irlandia U17
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_zv7almbz
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_zv7almbz
+#https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_zv7almbz
 
-#EXTINF:-1 tvg-id="Newcastle_United_vs_Sunderland___CH_3" tvg-name="Newcastle United vs Sunderland - CH 3" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="LIVE FORSAT",Newcastle United vs Sunderland - CH 3 [10:00 AM ET]
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558618_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+ 
 
-#EXTINF:-1 tvg-id="Everton_vs_Fulham___CH_3" tvg-name="Everton vs Fulham - CH 3" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="LIVE FORSAT",Everton vs Fulham - CH 3 [10:00 AM ET]
-https://rrty-sound.hunbiad.cn/rrty/hd-zh-1-4558611_gqzm.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Everton_vs_Fulham___CH_2" tvg-name="Everton vs Fulham - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="LIVE FORSAT",Everton vs Fulham - CH 2 [10:00 AM ET]
-https://live01-cn-ali.kdptepw.cn/live/03881356_tsc.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Newcastle_United_vs_Sunderland___CH_2" tvg-name="Newcastle United vs Sunderland - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1605140132847403008/29zfnVM0_400x400.jpg" group-title="LIVE FORSAT",Newcastle United vs Sunderland - CH 2 [10:00 AM ET]
-https://live01-cn-ali.kdptepw.cn/live/10472662_tsc.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Formula_1_GP_Abu_Dhabi___CH_2" tvg-name="Formula 1 GP Abu Dhabi - CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2088954775534514177/8jPk8bwL_400x400.jpg" group-title="LIVE FORSAT",Formula 1 GP Abu Dhabi - CH 2 [8:00 AM ET]
-https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/0400e58f-ee78-49df-8011-e7f15379000f/master.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="Wolfsburg_vs_Magdeburg" tvg-name="Wolfsburg vs Magdeburg" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="LIVE FORSAT",Wolfsburg vs Magdeburg [8:30 AM ET]
-http://193.47.62.55/hls/Q888QQQAAAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
-
-#EXTINF:-1 tvg-id="FC_St_Pauli_vs_Heidenheim" tvg-name="FC St Pauli vs Heidenheim" tvg-logo="https://pbs.twimg.com/profile_images/1500628606988558343/MLN0_jMP_400x400.jpg" group-title="LIVE FORSAT",FC St Pauli vs Heidenheim [8:30 AM ET]
-http://193.47.62.55/hls/Q888QQQAA.m3u8|referer=http://www.fawanews.sc/|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
+ 
 
 
 
