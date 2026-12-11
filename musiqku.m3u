@@ -195,9 +195,9 @@ https://dsgtq5sngxkde.cloudfront.net/tvone/index.m3u8
 http://op-flashcon-digdayahd-1.dens.tv/h/h40/index.m3u8?app_type=web&userid=lite&chname=
 
 #EXTINF:-1 tvg-name="iNEWS" tvg-logo="https://raw.githubusercontent.com/ali-fajar/KOSONG-KOSONG/refs/heads/main/Inews.jpg" group-title="NASIONAL", iNEWS 
-#EXTVLCOPT:http-user-agent=android-R+
-#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://r-plus.sedotcw3.workers.dev/index.m3u8?id=inews
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+#EXTVLCOPT:http-referrer=https://www.visionplus.id/
+https://dsgtq5sngxkde.cloudfront.net/inews/index.m3u8
 
 #EXTINF:-1 tvg-name="SINDO NEWS" tvg-logo="https://raw.githubusercontent.com/ali-fajar/KOSONG-KOSONG/refs/heads/main/Sindonews.jpg" group-title="NASIONAL", SINDO NEWS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
