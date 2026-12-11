@@ -6227,12 +6227,12 @@ https://raw.githubusercontent.com/tsender57-dotcom/iptv-rox-playlist/main/MyIPTV
 #EXTINF:-1 tvg-id="PERSIANA SPORT1" tvg-name="Persiana Sports" tvg-logo="https://www.parsatv.com/index_files/channels/persianasporttv.png" group-title="SPORTS",PERSIANA SPORTS 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
 #EXTVLCOPT:http-referrer=https://www.aparatchii.com/
-https://bintangstreaming.my.id/connect/index.m3u8?channel=persiana1&type=m3u8
+https://gg.hls2.xyz/live/IR%20-%20Persiana%20Sports/chunks.m3u8?nimblesessionid=25311773&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTEvMjAyNiA4OjUwOjI0IEFNJmhhc2hfdmFsdWU9WURmNUpjQVA5aWh5aE5OU1phSkc0QT09JnZhbGlkbWludXRlcz0zMA==
 
 #EXTINF:-1 tvg-id="PERSIANA SPORT2" tvg-name="Persiana Sports" tvg-logo="https://www.parsatv.com/index_files/channels/persianasporttv.png" group-title="SPORTS",PERSIANA SPORTS 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
 #EXTVLCOPT:http-referrer=https://www.aparatchii.com/
-https://bintangstreaming.my.id/connect/index.m3u8?channel=persiana2&type=m3u8
+https://gg.hls2.xyz/live/IR%20-%20Persiana%20Sports2/chunks.m3u8?nimblesessionid=25311840&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTEvMjAyNiA4OjUyOjIxIEFNJmhhc2hfdmFsdWU9ODF3NjJQZGhFNXNQREZhMjVDWGJiUT09JnZhbGlkbWludXRlcz0zMA==
 
 #EXTINF:-1 tvg-id="PERSIANA SPORT3" tvg-name="Persiana Sports" tvg-logo="https://www.parsatv.com/index_files/channels/persianasporttv.png" group-title="SPORTS",PERSIANA SPORTS 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
@@ -6435,19 +6435,19 @@ http://nkhwvlfz.ottclub.xyz/iptv/MHG766HMYBABXR/30015/index.m3u8
 
 #EXTINF:-1 tvg-id="bein1" tvg-name="BeIN Sports 1" tvg-logo="https://www.sporcafe-cad55a3442.xyz/assets/images/channels/beinsports1.png" group-title="SPORTS", BeIN Sports TR 1
 #EXTVLCOPT:http-referrer=https://tvjustin.net/
-https://andro.evrenesoglu301.click/checklist/batutest.m3u8
+https://andro.evrenesoglu311.click/checklist/batutest.m3u8
 
 #EXTINF:-1 tvg-id="bein1" tvg-name="BeIN Sports 2" tvg-logo="https://www.sporcafe-cad55a3442.xyz/assets/images/channels/beinsports2.png" group-title="SPORTS", BeIN Sports TR 2
 #EXTVLCOPT:http-referrer=https://tvjustin.net/
-https://andro.evrenesoglu301.click/checklist/androstreamlivebs2.m3u8
+https://andro.evrenesoglu311.click/checklist/androstreamlivebs2.m3u8
 
 #EXTINF:-1 tvg-id="bein1" tvg-name="BeIN Sports 3" tvg-logo="https://www.sporcafe-cad55a3442.xyz/assets/images/channels/beinsports3.png" group-title="SPORTS", BeIN Sports TR 3
 #EXTVLCOPT:http-referrer=https://tvjustin.net/
-https://andro.evrenesoglu301.click/checklist/androstreamlivebs3.m3u8
+https://andro.evrenesoglu311.click/checklist/androstreamlivebs3.m3u8
 
 #EXTINF:-1 tvg-id="bein1" tvg-name="BeIN Sports 4" tvg-logo="https://www.sporcafe-cad55a3442.xyz/assets/images/channels/beinsports4.png" group-title="SPORTS", BeIN Sports TR 4
 #EXTVLCOPT:http-referrer=https://tvjustin.net/
-https://andro.evrenesoglu301.click/checklist/androstreamlivebs4.m3u8
+https://andro.evrenesoglu311.click/checklist/androstreamlivebs4.m3u8
 
 
 #EXTINF:-1 tvg-id="cosmote 2" tvg-name="Cosmote 2" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/47sjz11630100858.png" group-title="SPORTS", COSMOTE 2
@@ -6650,19 +6650,19 @@ https://otte.live.fly.ww.aiv-cdn.net/dub-nitro/live/dash/enc/wybgz0orr8/out/v1/2
 
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/qadnsi1642604437.png" group-title="SPORTS", TIVIBU 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
-https://andro.evrenesoglu149.click/checklist/androstreamlivets1.m3u8
+https://andro.evrenesoglu311.click/checklist/androstreamlivets1.m3u8
 
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/kuasdm1642604455.png" group-title="SPORTS", TIVIBU 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
-https://andro.evrenesoglu149.click/checklist/androstreamlivets2.m3u8
+https://andro.evrenesoglu311.click/checklist/androstreamlivets2.m3u8
 
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/slwrz41642604502.png" group-title="SPORTS", TIVIBU 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
-https://andro.evrenesoglu149.click/checklist/androstreamlivets3.m3u8
+https://andro.evrenesoglu311.click/checklist/androstreamlivets3.m3u8
 
 #EXTINF:-1 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/59bqi81642604517.png" group-title="SPORTS", TIVIBU 4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
-https://andro.evrenesoglu149.click/checklist/androstreamlivets4.m3u8
+https://andro.evrenesoglu311.click/checklist/androstreamlivets4.m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVUs07q59doozAopJv57fU3f7mASa9e9n18-yW-f6plz2cuv9S1DTqglY&s=10" group-title="SPORTS", MTRSPT 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
@@ -6690,35 +6690,35 @@ https://dash2.antik.sk/stream/nvidia_eurosport1/playlist_cenc.mpd
 
 #EXTINF:-1 tvg-id="dazn1" tvg-name="Dazn 1Tr" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/mji3s21740769321.png" group-title="SPORTS", Dazn 1 TR
 #EXTVLCOPT:http-referrer=https://www.sporcafe6.xyz/
-https://andro.evrenesoglu149.click/checklist/androstreamlivebsm1.m3u8
+https://andro.evrenesoglu311.click/checklist/androstreamlivebsm1.m3u8
 
 #EXTINF:-1 tvg-id="dazn2" tvg-name="Dazn 2Tr" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/mji3s21740769321.png" group-title="SPORTS", Dazn 2 TR
 #EXTVLCOPT:http-referrer=https://www.sporcafe6.xyz/
-https://andro.evrenesoglu149.click/checklist/androstreamlivebsm2.m3u8
+https://andro.evrenesoglu311.click/checklist/androstreamlivebsm2.m3u8
 
 #EXTINF:-1 tvg-id="ssport" tvg-name="ssport" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/1u01u91643201009.png" group-title="SPORTS", SSport TR
 #EXTVLCOPT:http-referrer=https://www.sporcafe6.xyz/
-https://andro.evrenesoglu149.click/checklist/androstreamlivess1.m3u8
+https://andro.evrenesoglu311.click/checklist/androstreamlivess1.m3u8
 
 #EXTINF:-1 tvg-id="ssport2" tvg-name="ssport2" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/nrrvxp1643201048.png" group-title="SPORTS", SSport 2 TR
 #EXTVLCOPT:http-referrer=https://www.sporcafe6.xyz/
-https://andro.evrenesoglu149.click/checklist/androstreamlivess2.m3u8
+https://andro.evrenesoglu311.click/checklist/androstreamlivess2.m3u8
 
 #EXTINF:-1 tvg-id="ssport plus" tvg-name="ssport plus" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/iad1yp1643201082.png" group-title="SPORTS", SSport Plus 1 TR
 #EXTVLCOPT:http-referrer=https://www.sporcafe6.xyz/
-https://andro.evrenesoglu149.click/checklist/androstreamlivessplus1.m3u8
+https://andro.evrenesoglu311.click/checklist/androstreamlivessplus1.m3u8
 
 #EXTINF:-1 tvg-id="ssport plus2" tvg-name="ssport plus2" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/iad1yp1643201082.png" group-title="SPORTS", SSport Plus 2 TR
 #EXTVLCOPT:http-referrer=https://www.sporcafe6.xyz/
-https://andro.evrenesoglu149.click/checklist/androstreamlivessplus2.m3u8
+https://andro.evrenesoglu311.click/checklist/androstreamlivessplus2.m3u8
 
 #EXTINF:-1 tvg-id="spor smart" tvg-name="spor smart 1" tvg-logo="https://www.sporcafe-cad55a3442.xyz/assets/images/channels/smartspor.jpg" group-title="SPORTS", Spor Smart 1 TR
 #EXTVLCOPT:http-referrer=https://www.sporcafe6.xyz/
-https://andro.evrenesoglu149.click/checklist/androstreamlivesm1.m3u8
+https://andro.evrenesoglu311.click/checklist/androstreamlivesm1.m3u8
 
 #EXTINF:-1 tvg-id="spor smart2" tvg-name="spor smart 2" tvg-logo="https://www.sporcafe-cad55a3442.xyz/assets/images/channels/smartspor.jpg" group-title="SPORTS", Spor Smart 2 TR
 #EXTVLCOPT:http-referrer=https://www.sporcafe6.xyz/
-https://andro.evrenesoglu149.click/checklist/androstreamlivesm2.m3u8
+https://andro.evrenesoglu311.click/checklist/androstreamlivesm2.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE8zw5avVpxA0A-Xcvb2TqHn2qXSnu-0QrAdsckHhaOd6vZGjcXNFmuy0&s=10" group-title="SPORTS", SPORTSTV
