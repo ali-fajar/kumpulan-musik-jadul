@@ -5032,25 +5032,25 @@ https://bintangstreaming.my.id/admin2/index.m3u8?channel=lc5&type=m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-referrer=https://xstream.st/
-https://bintangstreaming.my.id/connect/index.m3u8?channel=efl1&type=m3u8
+https://bintangstreaming.my.id/admin2/index.m3u8?channel=lfe1&type=m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReQimh8XnSQb122zRMFUeZR7gJ6z3TgSBK2BcfRPvrOGtNa1t5rugzxSs&s=10" group-title="EFL", FA 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-referrer=https://xstream.st/
-https://bintangstreaming.my.id/connect/index.m3u8?channel=efl2&type=m3u8
+https://bintangstreaming.my.id/admin2/index.m3u8?channel=lfe2&type=m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReQimh8XnSQb122zRMFUeZR7gJ6z3TgSBK2BcfRPvrOGtNa1t5rugzxSs&s=10" group-title="EFL", FA 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-referrer=https://xstream.st/
-https://bintangstreaming.my.id/connect/index.m3u8?channel=efl3&type=m3u8
+https://bintangstreaming.my.id/admin2/index.m3u8?channel=lfe3&type=m3u8
 
 #EXTINF:-1 tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReQimh8XnSQb122zRMFUeZR7gJ6z3TgSBK2BcfRPvrOGtNa1t5rugzxSs&s=10" group-title="EFL", FA 4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-origin=https://xstream.st
 #EXTVLCOPT:http-referrer=https://xstream.st/
-https://bintangstreaming.my.id/connect/index.m3u8?channel=efl4&type=m3u8
+https://bintangstreaming.my.id/admin2/index.m3u8?channel=lfe4&type=m3u8
 
 
 
