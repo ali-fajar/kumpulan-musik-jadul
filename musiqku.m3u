@@ -4793,35 +4793,36 @@ https://d1sq2slp9afh7o.cloudfront.net/smil:snap/chunklist_b2596000_slENG.m3u8
 #EXTINF:-1 group-title="UNL" tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMSrHnMZ0dwNazbyvPDeXoQIl771QXd1wfecXH7crwRPxffoUxEuxLMGYn&s=10", UNL 1 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xstream.st/
-https://bintangstreaming.my.id/connect/index.m3u8?channel=unl1&type=m3u8
+#https://bintangstreaming.my.id/connect/index.m3u8?channel=unl1&type=m3u8
 
 #EXTINF:-1 group-title="UNL" tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMSrHnMZ0dwNazbyvPDeXoQIl771QXd1wfecXH7crwRPxffoUxEuxLMGYn&s=10", UNL 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xstream.st/
-https://bintangstreaming.my.id/connect/index.m3u8?channel=unl2&type=m3u8
+#https://bintangstreaming.my.id/connect/index.m3u8?channel=unl2&type=m3u8
 
 #EXTINF:-1 group-title="UNL" tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMSrHnMZ0dwNazbyvPDeXoQIl771QXd1wfecXH7crwRPxffoUxEuxLMGYn&s=10", UNL 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xstream.st/
-https://bintangstreaming.my.id/connect/index.m3u8?channel=unl3&type=m3u8
+#https://bintangstreaming.my.id/connect/index.m3u8?channel=unl3&type=m3u8
 
 #EXTINF:-1 group-title="UNL" tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMSrHnMZ0dwNazbyvPDeXoQIl771QXd1wfecXH7crwRPxffoUxEuxLMGYn&s=10", UNL 4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xstream.st/
-https://bintangstreaming.my.id/connect/index.m3u8?channel=unl4&type=m3u8
+#https://bintangstreaming.my.id/connect/index.m3u8?channel=unl4&type=m3u8
 
 #EXTINF:-1 group-title="UNL" tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSMSrHnMZ0dwNazbyvPDeXoQIl771QXd1wfecXH7crwRPxffoUxEuxLMGYn&s=10", UNL 5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
 #EXTVLCOPT:http-referrer=https://xstream.st/
-https://bintangstreaming.my.id/connect/index.m3u8?channel=unl5&type=m3u8
+#https://bintangstreaming.my.id/connect/index.m3u8?channel=unl5&type=m3u8
 
 =================================================LIGA INDONESIA=================================================================================================================
 
 
 
 #EXTINF:-1 tvg-logo="https://cdns.klimg.com/bola.net/library/upload/24/2025/12/1280x720/bri-super-league-log_49d0e29.jpg" group-title="LIGA INDONESIA", INDOSIAR
-#EXTVLCOPT:http-user-agent=Oxygen TV/5.9 (Linux;Android 10) ExoPlayerLib/2.12.2
-https://kitasaudara.my.id/o2.m3u8?id=indosiar
+#EXTVLCOPT:http-referrer=https://livetv.rkda.my.id/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36
+http://123.253.54.61:8000/hls/a52/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://cdns.klimg.com/bola.net/library/upload/24/2025/12/1280x720/bri-super-league-log_49d0e29.jpg" group-title="LIGA INDONESIA", INDOSIAR 1
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
