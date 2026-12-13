@@ -674,18 +674,18 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1
 #https://live2.jorvakstreamcache.com/live/channel14.m3u8
 #https://live2.domainkqt.cc/live/channel4.m3u8
 
-#EXTINF:-1 group-title="LIVE FORSAT" tvg-name="Italia U17 vs Belgia U17" tvg-logo="https://pbs.twimg.com/profile_images/1969536164278226944/e28p665b.jpg",Spanyol U17 vs Senegal U17
+#EXTINF:-1 group-title="LIVE FORSAT" tvg-name="Italia U17 vs Belgia U17" tvg-logo="https://pbs.twimg.com/profile_images/1969536164278226944/e28p665b.jpg",Prancis U17 vs Senegal U17
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_iy0p2k0u
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_iy0p2k0u
+#KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_l6ui17yz
+https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_l6ui17yx
 
 
-#EXTINF:-1 group-title="LIVE FORSAT" tvg-name="Argentina U17 vs Kroasia U17" tvg-logo="https://pbs.twimg.com/profile_images/1969536164278226944/e28p665b.jpg",Prancis U17 vs Italia U17
+#EXTINF:-1 group-title="LIVE FORSAT" tvg-name="Argentina U17 vs Kroasia U17" tvg-logo="https://pbs.twimg.com/profile_images/1969536164278226944/e28p665b.jpg",Spanyol U17 vs Italia U17
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_myr54vfp
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_myr54vfp
+#KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_5tib7e4t
+https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_5tib7e4t
 
 
 #EXTINF:-1 group-title="LIVE FORSAT" tvg-name="Brasil U17 vs Maroko U17" tvg-logo="https://pbs.twimg.com/profile_images/1969536164278226944/e28p665b.jpg",Brasil U17 vs Maroko U17
