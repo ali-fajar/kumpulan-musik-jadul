@@ -5797,10 +5797,10 @@ https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Max4.m3u8
 
 
 #EXTINF:-1 group-title="SPORT FORSAT" tvg-logo="http://picon.tivi-ott.net:25461/picon/ASIA/HONGKONG/nowsports.png", NOW PREMIER SPORTS 1
-https://raw.githubusercontent.com/ali-fajar/KOSONG-KOSONG/refs/heads/main/382835.m3u8
+#https://raw.githubusercontent.com/ali-fajar/KOSONG-KOSONG/refs/heads/main/382835.m3u8
 
 #EXTINF:-1 group-title="SPORT FORSAT" tvg-logo="http://picon.tivi-ott.net:25461/picon/ASIA/HONGKONG/nowsports.png", NOW PREMIER SPORTS 2
-https://raw.githubusercontent.com/ali-fajar/KOSONG-KOSONG/refs/heads/main/382834.m3u8
+#https://raw.githubusercontent.com/ali-fajar/KOSONG-KOSONG/refs/heads/main/382834.m3u8
 
 #EXTINF:-1 group-title="SPORT FORSAT" tvg-logo="http://picon.tivi-ott.net:25461/picon/BULGARIA/Diema-Sport-2.png",DIEMA SPORT 1 HD
 https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Diema1.m3u8
@@ -5856,17 +5856,6 @@ https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Sportselec
 #EXTINF:-1 group-title="SPORT FORSAT" tvg-logo="http://picon.tivi-ott.net:25461/picon/ASIA/SPORTS/Star-sport-select-2.png",STAR SPORTS SELECT 2 HD
 https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Sportselect2.m3u8
 
-#EXTINF:-1 group-title="SPORT FORSAT" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/┃UK┃ HUB PREMIER PPV/HUB PREMIER 1.png", HUB PREMIER 1 FHD
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1326.ts
-
-#EXTINF:-1 group-title="SPORT FORSAT" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/┃UK┃ HUB PREMIER PPV/HUB PREMIER 2.png",HUB PREMIER 2 FHD
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1325.ts
-
-#EXTINF:-1 group-title="SPORT FORSAT" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/┃UK┃ HUB PREMIER PPV/HUB PREMIER 3.png",HUB PREMIER 3 FHD
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1324.ts
-
-#EXTINF:-1 group-title="SPORT FORSAT" tvg-logo="http://picon.tivi-ott.net:25461/picon/UK/┃UK┃ HUB PREMIER PPV/HUB PREMIER 4.png",HUB PREMIER 4 FHD
-http://akqfvtyh.fhvpnw.com:88/live/7C7D3CDB/9726BCC9/1323.ts
 
 #EXTINF:-1 group-title="SPORT FORSAT" tvg-logo="http://picon.tivi-ott.net:25461/picon/MALTA/MT MALTA/TSN.png", TSN 1 HD
 https://raw.githubusercontent.com/ali-fajar/Tuyul-Jos/refs/heads/main/Tsn1.m3u8
