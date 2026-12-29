@@ -6198,25 +6198,22 @@ http://5esdg90l.alfalt.fun/iptv/ZQBKBVWT57B5HX/30201/index.m3u8
 
 
 
-#EXTINF:-1 tvg-id="PERSIANA SPORT1" tvg-name="Persiana Sports" tvg-logo="https://www.parsatv.com/index_files/channels/persianasporttv.png" group-title="SPORTS",PERSIANA SPORTS 1
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
-#EXTVLCOPT:http-referrer=https://www.aparatchii.com/
-https://gg.hls2.xyz/live/IR%20-%20Persiana%20Sports/chunks.m3u8?nimblesessionid=25311773&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTEvMjAyNiA4OjUwOjI0IEFNJmhhc2hfdmFsdWU9WURmNUpjQVA5aWh5aE5OU1phSkc0QT09JnZhbGlkbWludXRlcz0zMA==
+#EXTINF:-1 tvg-id="DIRECT1" tvg-name="DIRECT 1" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/f8fyyg1642114077.png" group-title="SPORTS",DIRECT SPORTS 1
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=45bbd582f220f438f896450d8306a3f2:582c6ba7f64bbc0f2d91c6b0c265760c
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/hubonmgf5k/out/v1/10560d92577e4917973aa4624124ecd6/cenc-sd.mpd
 
-#EXTINF:-1 tvg-id="PERSIANA SPORT2" tvg-name="Persiana Sports" tvg-logo="https://www.parsatv.com/index_files/channels/persianasporttv.png" group-title="SPORTS",PERSIANA SPORTS 2
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
-#EXTVLCOPT:http-referrer=https://www.aparatchii.com/
-https://gg.hls2.xyz/live/IR%20-%20Persiana%20Sports2/chunks.m3u8?nimblesessionid=25311840&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTEvMjAyNiA4OjUyOjIxIEFNJmhhc2hfdmFsdWU9ODF3NjJQZGhFNXNQREZhMjVDWGJiUT09JnZhbGlkbWludXRlcz0zMA==
+#EXTINF:-1 tvg-id="DIRECT SPORT2" tvg-name="DIRECT Sports" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/skuq0t1642114108.png" group-title="SPORTS",DIRECT SPORTS 2
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=18044a84b7e6c1bbf852591797e53a2c:38b3b6f8810917d89636927bddb79294
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/hufm7lgnhx/out/v1/5045630288d44123ba85427b2c36f29f/cenc-sd.mpd
 
-#EXTINF:-1 tvg-id="PERSIANA SPORT3" tvg-name="Persiana Sports" tvg-logo="https://www.parsatv.com/index_files/channels/persianasporttv.png" group-title="SPORTS",PERSIANA SPORTS 3
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
-#EXTVLCOPT:http-referrer=https://www.aparatchii.com/
-https://gg.hls2.xyz/live/IR%20-%20Persiana%20Sports3/chunks.m3u8?nimblesessionid=25311977&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTEvMjAyNiA4OjU2OjA4IEFNJmhhc2hfdmFsdWU9RlhLZGt6NmFkYS9PS1FXVlcwT2o0UT09JnZhbGlkbWludXRlcz0zMA==
 
-#EXTINF:-1 tvg-id="PERSIANA SPORT4" tvg-name="Persiana Sports" tvg-logo="https://www.parsatv.com/index_files/channels/persianasporttv.png" group-title="SPORTS",PERSIANA SPORTS 4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
-#EXTVLCOPT:http-referrer=https://www.aparatchii.com/
-https://gg.hls2.xyz/live/IR%20-%20Persiana%20Sports4/chunks.m3u8?nimblesessionid=25312003&wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTEvMjAyNiA4OjU3OjA1IEFNJmhhc2hfdmFsdWU9QkVRKzNLT3NnNW9uUFU3N1VFcWVmQT09JnZhbGlkbWludXRlcz0zMA==
+#EXTINF:-1 tvg-id="DIRECT SPORT3" tvg-name="DIRECT Sports" tvg-logo="http://picon.tivi-ott.net:25461/picon/ARGENTINA/CABLE PREMIUM/DIRECTV SPORTS.png" group-title="SPORTS",DIRECT SPORTS 3
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=8afa490e1640be969729fb459182e4ec:6f129820cdd5b6978a98c604c72cf05b
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/kp7qfx2tly/out/v1/bbfb730b45b74d4ea875d75786ea3f13/cenc-sd.mpd
+
 
 
 #EXTINF:0 tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/zj1pap1731234597.png" group-title="SPORTS" tvg-id="001" tvg-name="016-LABURATV", ASTRO ARENA HD
