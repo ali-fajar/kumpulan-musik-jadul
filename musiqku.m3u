@@ -3249,109 +3249,109 @@ https://livetvkilatlive.applecdnstore.com/livetv/2024/UK_ITV_3/tracks-v1a1/mono.
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_nwsd3m5r
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_nwsd3m5r
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_nwsd3m5r
 
 #EXTINF:-1 tvg-id="MNCTV" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml" tvg-logo="https://forsattv.my.id/gambar/mnctv.png" group-title="Indihome",MNC TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_3k1552mp
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_3k1552mp
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_3k1552mp
 
 #EXTINF:-1 tvg-id="GTV" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml" tvg-logo="https://raw.githubusercontent.com/ali-fajar/PUISI-CINTA/refs/heads/main/gtv.jpg" group-title="Indihome",GTV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_p7vlqu2a
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_p7vlqu2a
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_p7vlqu2a
 
 #EXTINF:-1 group-title="Indihome" tvg-id="iNews" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml" tvg-logo="https://raw.githubusercontent.com/ali-fajar/PUISI-CINTA/refs/heads/main/Inews.jpg",iNews
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_fn0qos3d
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_fn0qos3d
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_fn0qos3d
 
 
 #EXTINF:-1 tvg-id="--" group-title="Indihome" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_yvb8lpzs/landscape_carousel_hdpi.webp", CHINES DRAMA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_yvb8lpzs
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_yvb8lpzs
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_yvb8lpzs
 
 
 #EXTINF:-1 tvg-id="--" group-title="Indihome" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_s7gzj2we/landscape_carousel_hdpi.webp", CINEMA WORLD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_s7gzj2we
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_s7gzj2we
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_s7gzj2we
 
 
 #EXTINF:-1 tvg-id="--" group-title="Indihome" tvg-logo="https://raw.githubusercontent.com/ali-fajar/PUISI-CINTA/refs/heads/main/Trans7.png", Trans 7 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_a7dno7wk
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_a7dno7wk
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_a7dno7wk
 
 #EXTINF:-1 tvg-id="--" group-title="Indihome" tvg-logo="https://raw.githubusercontent.com/ali-fajar/PUISI-CINTA/refs/heads/main/Transtv.png", Trans TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_uakgnhip
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_uakgnhip
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_uakgnhip
  
 
 #EXTINF:-1 tvg-id=">Kompas TV" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_930nfsqj/landscape_carousel_hdpi.webp" group-title="Indihome",Kompas TV HD 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_930nfsqj
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_930nfsqj
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_930nfsqj
 
 #EXTINF:-1 tvg-id="--" group-title="Indihome" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_z7t4c568/landscape_carousel_hdpi.webp", MAXEAT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_z7t4c568
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_z7t4c568
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_z7t4c568
 
 
 #EXTINF:0 tvg-id="NET.id" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_keojjla6/landscape_carousel_hdpi.webp" group-title="Indihome", MDTV HD
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_keojjla6
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_keojjla6
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_keojjla6
  
 #EXTINF:-1 tvg-id="--" group-title="Indihome" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_psqdb637/landscape_carousel_hdpi.webp", MAXREAL
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_psqdb637
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_psqdb637
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_psqdb637
 
 #EXTINF:-1 tvg-id="--" group-title="Indihome" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_720wy4x6/landscape_carousel_hdpi.webp", MAXSTREAK
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_720wy4x6
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_720wy4x6
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_720wy4x6
   
 #EXTINF:-1 tvg-id="--" group-title="Indihome" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_urq0w0mp/landscape_carousel_hdpi.webp", BIOSKOP INDONESIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_urq0w0mp
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_urq0w0mp
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_urq0w0mp
   
 
 #EXTINF:-1 tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_ixad1kw8/landscape_carousel_hdpi.webp"group-title="Indihome",MAXSTREAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_ixad1kw8
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_ixad1kw8
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_ixad1kw8
 
 #EXTINF:-1 group-title="Indihome" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_7vx2webw/landscape_carousel_hdpi.webp", CINEMAX
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_7vx2webw
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_7vx2webw
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_7vx2webw
 
 #EXTINF:-1 group-title="Indihome" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_animal%20planet.png",Animal Planet
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_oyquzepi
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_oyquzepi
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_oyquzepi
 
 #EXTINF:-1 group-title="Indihome" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_curiosity.png",Curiosity
 #https://cdn08jtedge.indihometv.com/dassdvr/194/curiosity/manifest.mpd
@@ -3361,13 +3361,13 @@ https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_oyquzepi
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_nhmzmt8u
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_nhmzmt8u
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_nhmzmt8u
 
 #EXTINF:-1 group-title="Indihome" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_efpv3846/landscape_carousel_hdpi.webp", DISCOVERY
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_efpv3846
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_efpv3846
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_efpv3846
 
 #EXTINF:-1 group-title="Indihome" tvg-logo="https://raw.githubusercontent.com/apistech/project/refs/heads/main/logo/image_ch_flik.png",Flik
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
@@ -3378,13 +3378,13 @@ https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_efpv3846
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_meap4fi2
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_meap4fi2
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_meap4fi2
 
 #EXTINF:-1 tvg-id="SindoNews.id" group-title="Indihome" tvg-logo="https://images.maxstream.tv//sites/default/files/entry/0_nhoeiawb/landscape_carousel_hdpi.webp", Sindonews
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_nhoeiawb
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_nhoeiawb
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_nhoeiawb
 
 #EXTINF:-1 tvg-id="--" group-title="Indihome" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/70/Logo_IndiHome_TV.png", Al Jazeera
 #https://cdn10jtedge.indihometv.com/atm/DASH/aljazeera/manifest.mpd
