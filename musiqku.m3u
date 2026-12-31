@@ -114,7 +114,7 @@ https://d2tjypxxy769fn.cloudfront.net/out/v1/b8b9b1d5f80f45649b4a3619291551ab/in
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_uakgnhip
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_uakgnhip
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_uakgnhip
 
 
 #EXTINF:-1 tvg-name="TRANS 7" tvg-logo="https://raw.githubusercontent.com/ali-fajar/KOSONG-KOSONG/refs/heads/main/Trans7.png" group-title="NASIONAL", TRANS 7
@@ -128,7 +128,7 @@ https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_uakgnhip
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://bintangstreaming.my.id/1maxstream1/drm.php?id=0_a7dno7wk
-https://bintangstreaming.my.id/1maxstream1/stream.php/.mpd?id=0_a7dno7wk
+https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_a7dno7wk
 
 #EXTINF:-1 tvg-name="ANTV" tvg-logo="https://raw.githubusercontent.com/ali-fajar/KOSONG-KOSONG/refs/heads/main/Antv.png" group-title="NASIONAL", ANTV 
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
