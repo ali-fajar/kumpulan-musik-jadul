@@ -27,13 +27,14 @@ https://d2xz2v5wuvgur6.cloudfront.net/out/v1/d6b026ad50f14b7f9af5ddd5450007d4/in
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://ck-pidio-auto.shiokambing75.workers.dev/
-https://bintangstreaming.my.id/forsat23/podi1.php/.mpd?id=205
+#https://bintangstreaming.my.id/forsat23/podi1.php/.mpd?id=205
 
 #EXTINF:-1 tvg-logo="https://forsattv.my.id/gambar/indosiar.jpg" group-title="NASIONAL", INDOSIAR +
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6a8b65c83036329e7185b9cd8cbdee29:0eb2beb5633f8e35cafab45af3d21de0
 #https://etslive-v3-vidio-com-tokenized.akamaized.net/stream/205/res=1080p/file/drm/dash/stream.mpd?hdntl=exp=1789129693~acl=%2fstream%2f205%2fres%3d1080p%2ffile%2fdrm%2fdash%2fstream.mpd!%2fstream%2f205%2ffile%2fdrm%2fdash%2f*%2faac%2f*!%2fstream%2f205%2ffile%2fdrm%2fdash%2f*%2f*-1080p%2f*!%2fstream%2f205%2ffile%2fdrm%2fdash%2f*%2f*-720p%2f*!%2fstream%2f205%2ffile%2fdrm%2fdash%2f*%2f*-480p%2f*!%2fstream%2f205%2ffile%2fdrm%2fdash%2f*%2f*-360p%2f*~id=227701017~data=hdntl~hmac=d3615cbaa813566b13c7fad1be9dbdd6c8cdeb44593e915c2914dbcc324d748e
+https://thunderbolt.web.id/live/gratis/123/2.m3u8
 
 
 #EXTINF:-1 tvg-logo="https://forsattv.my.id/gambar/indosiar.jpg" group-title="NASIONAL", INDOSIAR 2
@@ -70,14 +71,15 @@ https://d2xz2v5wuvgur6.cloudfront.net/out/v1/997ce8767b604fae9fce05379b3b8b3a/in
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://ck-pidio-auto.shiokambing75.workers.dev/
-https://bintangstreaming.my.id/forsat23/podi1.php/.mpd?id=204
+#https://bintangstreaming.my.id/forsat23/podi1.php/.mpd?id=204
 
-#EXTINF:-1 tvg-logo="https://www.mncvision.id/userfiles/image/channel/sctv.png" group-title="NASIONAL",SCTV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/ali-fajar/KOSONG-KOSONG/refs/heads/main/Sctv.jpg" group-title="NASIONAL",SCTV
 EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://ck-pidio-auto.shiokambing75.workers.dev/
 #https://bintangstreaming.my.id/forsat23/pido.php/.mpd?id=204
+https://thunderbolt.web.id/live/gratis/123/1.m3u8
 
 #EXTINF:-1 tvg-id="SCTV" tvg-url="" tvg-logo="https://raw.githubusercontent.com/ali-fajar/KOSONG-KOSONG/refs/heads/main/Sctv.jpg" group-title="NASIONAL",SCTV +
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -122,6 +124,8 @@ https://bintangstreaming.my.id/1maxstream1/stream1.php/.mpd?id=0_uakgnhip
 #EXTVLCOPT:http-origin=https://20.detik.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
 #https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
+https://thunderbolt.web.id/live/gratis/123/5.m3u8
+
 
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/ali-fajar/KOSONG-KOSONG/refs/heads/main/Trans7.png" group-title="NASIONAL", Trans 7 HD
