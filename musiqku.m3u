@@ -6086,24 +6086,24 @@ https://udn-streamer1.cdn.3bbtv.com:8443/3bb/live/29/29.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
 #EXTVLCOPT:http-origin=https://vern.cjk71vanywherect4uezbean.shop
 #EXTVLCOPT:http-referrer=https://vern.cjk71vanywherect4uezbean.shop/
-https://bintangstreaming.my.id/connect/index.m3u8?channel=voly1&type=m3u8
+https://bintangstreaming.my.id/admin2/index.m3u8?channel=voly1&type=m3u8
 
 #EXTINF:-1 tvg-logo="https://thumbs.tvonenews.com/thumbnail/2025/10/26/68fe4f53d7450-logo-livoli-divisi-1-2025_1265_711.jpg" group-title="LIVE VOLLY", VOLLEY 2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (iPhone14,6; U; CPU iPhone OS 15_4 like Mac OS X) AppleWebKit/602.1.50 (KHTML, like Gecko) Version/10.0 Mobile/19E241 Safari/602.1
 #EXTVLCOPT:http-referrer=https://cdnstreaming.chuoichientv.com/
 #EXTVLCOPT:http-origin=https://cdnstreaming.chuoichientv.com
 #https://gckc0525.edgemaxcdn.org/live/chuoi99.flv
-https://bintangstreaming.my.id/connect/index.m3u8?channel=voly2&type=m3u8
+https://bintangstreaming.my.id/admin2/index.m3u8?channel=voly2&type=m3u8
 
 
 #EXTINF:-1 tvg-logo="https://thumbs.tvonenews.com/thumbnail/2025/10/26/68fe4f53d7450-logo-livoli-divisi-1-2025_1265_711.jpg" group-title="LIVE VOLLY", VOLLEY 3
 #EXTVLCOPT:http-referrer=https://oswald.e9ji2xupperxxntvntold.sbs/
 #EXTVLCOPT:http-origin=https://oswald.e9ji2xupperxxntvntold.sbs
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36
-https://bintangstreaming.my.id/connect/index.m3u8?channel=voly3&type=m3u8
+https://bintangstreaming.my.id/admin2/index.m3u8?channel=voly3&type=m3u8
 
 #EXTINF:-1 group-title="LIVE VOLLY" tvg-logo="http://picon.tivi-ott.net:25461/picon/Poland/┃PL┃ POLSAT SPORT/POLSAT SPORT 1.png",  POLSAT SPORT 1 FHD
-https://raw.githubusercontent.com/tsender57-dotcom/iptv-rox-playlist/main/MyIPTV/channels10/1729162.m3u8
+#https://raw.githubusercontent.com/tsender57-dotcom/iptv-rox-playlist/main/MyIPTV/channels10/1729162.m3u8
 
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQI0l_fI69c5ErkLv7Y-wFxkzqCowcak-dkdoKW-0i1R0hhfSzuaMxRw6vI&s=10" group-title="LIVE VOLLY", LIVE VOLLEY ONLY 1
@@ -6145,19 +6145,19 @@ https://tfqv3gr5dgmttgha1hcto8yzdncbafisg17ufgrz8yhuxgjtse5ucpf5gk.100ycdn.com/l
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa1XRJxlnaqk7npLH1co4BRc4a5ARj2tQDP0EDbKWbkriQf9ahbqwg3c4M&s=10" group-title="LIVE VOLLY", VOLI DUNIA 1
 #EXTVLCOPT:http-referrer=https://mahsunsports.xyz/
 #EXTVLCOPT:http-origin=https://mahsunsports.xyz/
-https://andro.evrenesoglu149.click/checklist/androstreamlivess1.m3u8
+#https://andro.evrenesoglu149.click/checklist/androstreamlivess1.m3u8
 
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa1XRJxlnaqk7npLH1co4BRc4a5ARj2tQDP0EDbKWbkriQf9ahbqwg3c4M&s=10" group-title="LIVE VOLLY", VOLI DUNIA 2
 #EXTVLCOPT:http-referrer=https://mahsunsports.xyz/
 #EXTVLCOPT:http-origin=https://mahsunsports.xyz/
-https://andro.evrenesoglu149.click/checklist/androstreamlivess2.m3u8
+#https://andro.evrenesoglu149.click/checklist/androstreamlivess2.m3u8
 
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTa1XRJxlnaqk7npLH1co4BRc4a5ARj2tQDP0EDbKWbkriQf9ahbqwg3c4M&s=10" group-title="LIVE VOLLY", VOLI DUNIA 3
 #EXTVLCOPT:http-referrer=https://mahsunsports.xyz/
 #EXTVLCOPT:http-origin=https://mahsunsports.xyz/
-https://andro.evrenesoglu149.click/checklist/androstreamlivetrtsy.m3u8
+#https://andro.evrenesoglu149.click/checklist/androstreamlivetrtsy.m3u8
 
 
 =========================================== SPORTS======================================================
